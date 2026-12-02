@@ -1,43 +1,48 @@
-# 🚀 Fluterius - 3D Space Tunnel Shooter 🎮
+# 🚀 Fluterius — 3D Space Tunnel Shooter
 
-✨ Inspired by [**<u>Operius</u>**](https://gx.games/games/8z54je/operius/) from [**<u>Opera GX Browser</u>**](https://www.opera.com/gx) (originally developed by Mors), this is a thrilling 3D space tunnel shooter built with Flutter! 🛸
+A retro 3D space tunnel shooter inspired by [Operius](https://gx.games/games/8z54je/operius/) (the [Opera GX](https://www.opera.com/gx) offline game, originally by Mors) — built with **Flutter** and a hand-rolled pseudo-3D renderer. No game engine: every frame of the tunnel is projected in pure Dart.
+
+## 🎮 [Play Fluterius in your browser](https://musaddiq625.github.io/fluterius) — no install, runs on web and mobile browser
 
 ## 🔥 Features
-- 🌌 **3D Tunnel Effect** - Immersive cylindrical tunnel with dynamic depth
-- 💥 **Space Combat** - Navigate through endless tunnel while fighting enemies
-- ⚡ **Dynamic Difficulty** - Enemy spawn rate increases over time
-- ✨ **Particle Effects** - Explosive visual feedback with depth-based rendering
-- 🔊 **Audio Immersion** - Space soundtrack with sound effects
-- ❤️ **Lives System** - 3 lives with invincibility mechanics
-- ⏱️ **Time Challenge** - 60-second survival mode
-- 🏆 **Score Tracking** - Real-time scoring system
 
-## 🎮 How to Play
-1. 🕹️ **Navigate** - Hold & drag to move through the 3D tunnel
-2. 🔫 **Shoot** - Single tap/click to fire at enemies
-3. 🛡️ **Survive** - Avoid collisions and survive for 60 seconds
-4. 🏅 **Score** - Build your high score by destroying enemies
+- 🌌 **3D tunnel effect** — immersive cylindrical tunnel with dynamic depth
+- 💥 **Space combat** — navigate an endless tunnel while fighting enemies
+- ⚡ **Dynamic difficulty** — enemy spawn rate increases over time
+- ✨ **Particle effects** — explosive visual feedback with depth-based rendering
+- 🔊 **Audio immersion** — space soundtrack with sound effects
+- ❤️ **Lives system** — 3 lives with invincibility mechanics
+- ⏱️ **Time challenge** — 60-second survival mode
+- 🏆 **Score tracking** — real-time scoring system
 
-## 🚀 Getting Started
-1. 📥 Clone the repository
-2. ⚙️ Install Flutter dependencies: `flutter pub get`
-3. ▶️ Run the game: `flutter run`
+## ⚙️ Technical highlights
 
-## ⚙️ Technical Highlights
-🔧 Built with **Flutter + Custom 3D Rendering** • Minimal dependencies for optimal performance
+- **Custom pseudo-3D renderer** (`lib/src/game/game_renderer.dart`) — perspective projection with depth-sorted tunnel geometry, hand-rolled in Dart rather than delegated to a game engine
+- **Particle and explosion systems as first-class models** — every hit, death and pickup spawns physics-driven debris with depth-based scaling
+- **Object-type driven world** — enemies, pickups and projectiles share one polymorphic pipeline (`game_logic_manager.dart`)
+- **Sound design** wired through `just_audio` behind a central audio manager — music and effects mixed independently
 
-## 💻 Runs smoothly on:
+## 🎮 How to play
+
+1. 🕹️ **Navigate** — hold & drag to move through the 3D tunnel
+2. 🔫 **Shoot** — single tap/click to fire at enemies
+3. 🛡️ **Survive** — avoid collisions and survive for 60 seconds
+4. 🏅 **Score** — build your high score by destroying enemies
+
+## 💻 Runs on
+
 - 🌐 Web
 - 📱 Mobile app
-- 📲 Mobile browser 
+- 📲 Mobile browser
 - 🖥️ Desktop
 
-## 🎮 [Click here to Play Fluterius](https://musaddiq625.github.io/fluterius)
+## 🚀 Run locally
 
-## 👾 Gameplay
-
-*Experience the thrill of navigating through a 3D space tunnel while engaging in intense combat!* 🚀💥👾
+```bash
+flutter pub get
+flutter run -d chrome
+```
 
 ---
 
-Made with ❤️ by [Musaddiq625](https://github.com/musaddiq625) 🚀
+Made with ❤️ by [Musaddiq625](https://github.com/musaddiq625)
